@@ -1,0 +1,4 @@
+name,sku,supplier,description,unit,price_unit,price_dozen,price_box,min_qty,image_url,category,colors,enabled_box,active
+Membrana ATACADO,M-001,Casanova,"Estojo rígido e ventilado para prótese dentária. Cores sortidas. Material PP atóxico.",un,1,12,,6,,Higiene,"Preto, Branco, Azul",true,true
+Escova Dental Macia,ED-010,OralCo,"Cabo ergonômico. Cerdas macias.",un,3.5,36,,6,,Higiene,"Azul, Rosa, Verde",true,true
+Fio Dental 25m,FD-025,OralCo,"Fio dental 25 metros.",un,4.9,54,,6,,Higiene,,true,true
